@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Detalle de Solicitud - HampCode</title>
+  <link rel="stylesheet" href="../../css/styles.css" />
+</head>
+<body>
+  <!-- Navbar Usuario -->
+  <header class="navbar-user">
+    <div class="container">
+      <h1 class="logo">hamp<span>code</span></h1>
+      <nav class="nav-menu">
+        <a href="solicitud-list.html" class="nav-link active">Solicitudes</a>
+        <a href="../proyecto/proyecto-list.html" class="nav-link">Proyectos</a>
+      </nav>
+      <button id="btnCerrarSesion" class="btn-cerrar-sesion">Cerrar Sesión</button>
+    </div>
+  </header>
+
+  <!-- Contenido Principal -->
+  <main class="main-content">
+    <div class="container">
+      <!-- Navegación -->
+      <div class="navegacion">
+        <a href="solicitud-list.html" class="btn-volver">← Volver al listado</a>
+      </div>
+
+      <!-- Detalle de Solicitud -->
+      <div class="detalle-container" id="detalleContainer">
+        <h2>Detalle de Solicitud</h2>
+
+        <div class="detalle-grid">
+          <div class="detalle-item">
+            <label>Nombre Completo</label>
+            <p id="detNombre">-</p>
+          </div>
+
+          <div class="detalle-item">
+            <label>Email</label>
+            <p id="detEmail">-</p>
+          </div>
+
+          <div class="detalle-item">
+            <label>Empresa</label>
+            <p id="detEmpresa">-</p>
+          </div>
+
+          <div class="detalle-item">
+            <label>Teléfono</label>
+            <p id="detTelefono">-</p>
+          </div>
+
+          <div class="detalle-item">
+            <label>Tipo de Proyecto</label>
+            <p id="detTipo">-</p>
+          </div>
+
+          <div class="detalle-item">
+            <label>Presupuesto</label>
+            <p id="detPresupuesto">-</p>
+          </div>
+
+          <div class="detalle-item">
+            <label>Timeline</label>
+            <p id="detTimeline">-</p>
+          </div>
+
+          <div class="detalle-item">
+            <label>Fecha de Recepción</label>
+            <p id="detFecha">-</p>
+          </div>
+
+          <div class="detalle-item detalle-full">
+            <label>Descripción del Proyecto</label>
+            <p id="detDescripcion">-</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer Usuario -->
+  <footer class="footer-user">
+    <div class="container">
+      <p>&copy; 2025 HampCode. Panel de administración.</p>
+    </div>
+  </footer>
+
+  <!-- JavaScript -->
+  <script src="../../js/solicitud.js"></script>
+</body>
+</html>

@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Crear Cuenta - HampCode</title>
+  <meta name="description" content="Regístrate en HampCode y comienza a desarrollar proyectos web profesionales con Angular y Spring Boot." />
+  <meta name="robots" content="noindex, nofollow" />
+  <link rel="stylesheet" href="../../css/styles.css" />
+</head>
+<body class="auth-page">
+  <div class="auth-container">
+    <!-- Form -->
+    <div class="auth-form-wrapper">
+      <div class="auth-form-content">
+        <div class="form-header">
+          <h2>Crear cuenta</h2>
+          <p>Paso <span id="currentStep">1</span> de 2</p>
+        </div>
+
+        <!-- Progress Bar -->
+        <div class="progress-container">
+          <div class="progress-bar">
+            <div class="progress-fill" id="progressFill"></div>
+          </div>
+        </div>
+
+        <!-- Registration Form -->
+        <form class="auth-form" id="signupForm">
+          <!-- Step 1: Información Personal -->
+          <div class="form-step active" id="step1">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="firstName">Nombre</label>
+                <input
+                  type="text"
+                  id="firstName"
+                  name="firstName"
+                  placeholder="Tu nombre"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <label for="lastName">Apellido</label>
+                <input
+                  type="text"
+                  id="lastName"
+                  name="lastName"
+                  placeholder="Tu apellido"
+                  required
+                />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Correo electrónico</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="tu@email.com"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="phone">Teléfono (opcional)</label>
+              <input
+                type="tel"
+                id="phone"
+                name="phone"
+                placeholder="+51 999 888 777"
+              />
+            </div>
+
+            <button type="button" class="btn-submit" id="nextBtn">
+              Siguiente
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M5 12h14M12 5l7 7-7 7"/>
+              </svg>
+            </button>
+          </div>
+
+          <!-- Step 2: Contraseña y Términos -->
+          <div class="form-step" id="step2">
+            <div class="form-group">
+              <label for="username">Nombre de usuario</label>
+              <input
+                type="text"
+                id="username"
+                name="username"
+                placeholder="Elige tu nombre de usuario"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="password">Contraseña</label>
+              <div class="password-input">
+                <input
+                  type="password"
+                  id="password"
+                  name="password"
+                  placeholder="Mínimo 8 caracteres"
+                  required
+                />
+                <button type="button" class="toggle-password">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+                    <circle cx="12" cy="12" r="3"/>
+                  </svg>
+                </button>
+              </div>
+              <div class="password-strength">
+                <div class="strength-bar">
+                  <div class="strength-fill"></div>
+                </div>
+                <span class="strength-text"></span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="confirmPassword">Confirmar contraseña</label>
+              <div class="password-input">
+                <input
+                  type="password"
+                  id="confirmPassword"
+                  name="confirmPassword"
+                  placeholder="Repite tu contraseña"
+                  required
+                />
+                <button type="button" class="toggle-password">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+                    <circle cx="12" cy="12" r="3"/>
+                  </svg>
+                </button>
+              </div>
+            </div>
+
+            <div class="form-group checkbox-group">
+              <label class="checkbox-label">
+                <input type="checkbox" required />
+                <span class="checkbox-custom"></span>
+                <span class="checkbox-text">
+                  Acepto los <a href="#" class="link">Términos</a> y <a href="#" class="link">Privacidad</a>
+                </span>
+              </label>
+            </div>
+
+            <div class="form-actions">
+              <button type="button" class="btn-back" id="prevBtn">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M19 12H5M12 19l-7-7 7-7"/>
+                </svg>
+                Atrás
+              </button>
+              <button type="submit" class="btn-submit">
+                Crear cuenta
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M5 12h14M12 5l7 7-7 7"/>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </form>
+
+        <div class="form-footer">
+          <p>¿Ya tienes cuenta? <a href="signin.html" class="link-primary">Inicia sesión</a></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- JavaScript -->
+  <script src="../../js/auth.js"></script>
+</body>
+</html>

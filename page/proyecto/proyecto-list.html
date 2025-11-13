@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Mis Proyectos - HampCode</title>
+  <link rel="stylesheet" href="../../css/styles.css" />
+</head>
+<body>
+  <!-- Navbar Usuario -->
+  <header class="navbar-user">
+    <div class="container">
+      <h1 class="logo">hamp<span>code</span></h1>
+      <nav class="nav-menu">
+        <a href="../solicitud/solicitud-list.html" class="nav-link">Solicitudes</a>
+        <a href="proyecto-list.html" class="nav-link active">Proyectos</a>
+      </nav>
+      <button id="btnCerrarSesion" class="btn-cerrar-sesion">Cerrar Sesión</button>
+    </div>
+  </header>
+
+  <!-- Contenido Principal -->
+  <main class="main-content">
+    <div class="container">
+      <!-- Encabezado -->
+      <div class="page-header">
+        <h2>Mis Proyectos</h2>
+        <p>Total: <strong id="totalProyectos">0</strong></p>
+      </div>
+
+      <!-- Acciones -->
+      <div class="filtros">
+        <input
+          type="text"
+          id="filtroBuscar"
+          placeholder="Buscar por nombre o descripción..."
+          class="input-buscar"
+        />
+        <select id="filtroEstado" class="select-filtro">
+          <option value="">Todos los estados</option>
+          <option value="en-proceso">En Proceso</option>
+          <option value="completado">Completado</option>
+          <option value="pausado">Pausado</option>
+        </select>
+        <a href="proyecto-form.html" class="btn-nuevo-proyecto">
+          + Nuevo Proyecto
+        </a>
+      </div>
+
+      <!-- Tabla de Proyectos -->
+      <div class="tabla-container">
+        <table class="tabla-solicitudes">
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Nombre</th>
+              <th>Cliente</th>
+              <th>Tecnología</th>
+              <th>Estado</th>
+              <th>Fecha Inicio</th>
+              <th>Acciones</th>
+            </tr>
+          </thead>
+          <tbody id="tablaProyectos">
+            <!-- Se carga dinámicamente -->
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer Usuario -->
+  <footer class="footer-user">
+    <div class="container">
+      <p>&copy; 2025 HampCode. Panel de administración.</p>
+    </div>
+  </footer>
+
+  <!-- JavaScript -->
+  <script src="../../js/solicitud.js"></script>
+  <script src="../../js/proyecto.js"></script>
+</body>
+</html>
